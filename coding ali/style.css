@@ -1,0 +1,31 @@
+* {
+    margin: 0%;
+    padding: 0%;
+
+}
+body{
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/014/378/559/small/dark-black-and-gray-blurred-gradient-background-has-a-little-abstract-light-soft-background-for-wallpaper-design-graphic-and-presentation-backdrop-wall-free-photo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;   
+}
+
+.navbar {
+    background-color: white;
+
+}
+
+.nav-itemme {
+    color: white;
+    background-color: red;
+    /* color: white; */
+
+}
+
+.navbar-nav {
+    position: relative;
+    right: -1000px;
+}
+.paragraphs{
+color: white;
+text-align: center;
+}
